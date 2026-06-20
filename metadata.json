@@ -1,0 +1,6 @@
+{
+  "name": "Electro Brend",
+  "description": "Elektrotexnik jihozlar va sanoat avtomatika tizimlarining professional onlayn do'koni. Chaqmoq tezligida xizmat ko'rsatish!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
